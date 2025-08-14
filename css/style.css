@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+  color: #e0e0e0;
+  background: #0a0a0a;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+header {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+}
+
+.logo {
+  width: 80px;
+  margin-bottom: 16px;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  background: linear-gradient(90deg, #00f0ff, #7d5fff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  margin-bottom: 20px;
+}
+
+nav a {
+  margin: 0 10px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.btn {
+  background: #00f0ff;
+  color: #000;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.section {
+  padding: 60px 0;
+  background: #0f0f0f;
+}
+
+.section.dark {
+  background: #0a0a0a;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #00f0ff;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  margin: 10px 0;
+  font-size: 1.1rem;
+}
+
+pre {
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 8px;
+  overflow: auto;
+  font-size: 0.9rem;
+}
+
+footer {
+  text-align: center;
+  padding: 40px 0;
+  background: #000;
+  font-size: 0.9rem;
+  opacity: 0.7;
+}

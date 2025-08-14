@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VeilNet — Анонимная сеть нового поколения</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <img src="img/logo.png" alt="VeilNet Logo" class="logo" />
+      <h1>VeilNet</h1>
+      <p>Свобода. Анонимность. Без компромиссов.</p>
+      <nav>
+        <a href="#about">О нас</a>
+        <a href="#features">Особенности</a>
+        <a href="#get-started">Начать</a>
+        <a href="https://github.com/VeilNet-Foundation" class="btn">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>Что такое VeilNet?</h2>
+      <p>VeilNet — это децентрализованная анонимная сеть, созданная как безопасная альтернатива Tor и I2P. Мы устранили уязвимости, связанные с контролем входных и выходных узлов.</p>
+    </div>
+  </section>
+
+  <section id="features" class="section dark">
+    <div class="container">
+      <h2>Особенности</h2>
+      <ul>
+        <li>✅ Нет exit-узлов — только внутренняя сеть</li>
+        <li>✅ Multipath Onion + Garlic Routing</li>
+        <li>✅ Обратные туннели для сервисов</li>
+        <li>✅ Репутация узлов против Sybil-атак</li>
+        <li>✅ .veil-адреса (аналог .onion)</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="get-started" class="section">
+    <div class="container">
+      <h2>Начать</h2>
+      <pre><code>git clone https://github.com/VeilNet-Foundation/core.git
+cd core
+go build
+./core --addr :8001</code></pre>
+      <p>Подробнее в <a href="https://github.com/VeilNet-Foundation/core">репозитории</a>.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2025 VeilNet. Лицензия MIT.</p>
+      <p>Скрытие — не преступление. Приватность — не роскошь.</p>
+    </div>
+  </footer>
+</body>
+</html>
